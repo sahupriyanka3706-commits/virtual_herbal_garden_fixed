@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Tulsi",
+    "scientificName": "Ocimum tenuiflorum",
+    "localNames": ["Holy Basil"],
+    "category": "Immunity",
+    "description": "Sacred plant known for boosting immunity and respiratory health.",
+    "medicinalUses": "Treats cold, cough, improves immunity.",
+    "precautions": "Avoid excess use during pregnancy.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Ocimum_tenuiflorum2.jpg",
+    "modelUrl": ""
+  },
+  {
+    "name": "Neem",
+    "scientificName": "Azadirachta indica",
+    "localNames": ["Margosa"],
+    "category": "Skin Care",
+    "description": "Used in Ayurveda for skin and blood purification.",
+    "medicinalUses": "Treats acne, eczema, and boosts skin health.",
+    "precautions": "Avoid large doses internally.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Neem_leaves.jpg",
+    "modelUrl": ""
+  },
+  {
+    "name": "Aloe Vera",
+    "scientificName": "Aloe barbadensis miller",
+    "localNames": ["Ghritkumari"],
+    "category": "Digestion",
+    "description": "Succulent plant used for skin care and digestion.",
+    "medicinalUses": "Soothes skin burns, aids digestion.",
+    "precautions": "Overuse can cause laxative effect.",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Aloe_vera_flower.JPG",
+    "modelUrl": ""
+  }
+]
